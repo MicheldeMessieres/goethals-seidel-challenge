@@ -131,6 +131,12 @@ ENGINES: dict[str, ReplayEngine] = {
         "orders": range(3, 64, 2),
         "composite": False,
     },
+    "kkss-hkt-v1": {
+        "stratum": "kkss",
+        "sources": ("research/starter/kkss/g_hkt.c",),
+        "orders": range(5, 128, 2),
+        "composite": False,
+    },
     "best-census-hkt-v1": {
         "stratum": "best",
         "sources": ("research/starter/best/best_hkt.c",),
