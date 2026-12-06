@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "entry_id": "kkss-n73",
+  "entry_sha256": "055dca953ff797a16a5ae12d5bd1aa914a30d122bad9a44019f41be4a48c9631",
+  "engine_id": "kkss-hkt-v1",
+  "engine_sha256": {
+    "research/starter/kkss/g_hkt.c": "e1f0b02833d4d2733816fdef828b33e369feb7e98c9006817cfcafd4ae13df12"
+  },
+  "mode": "full",
+  "status": "passed",
+  "host": "K11, bos-game, versalife, laptop, windcharger, jovana-mac",
+  "threads": 44,
+  "date": "2026-12-06",
+  "wall_seconds": 600568.0,
+  "command": "gcc -O3 -march=native -fopenmp -DWIDE g_hkt.c -lm -o g_hkt_w (cc -O3 -march=native -DWIDE g_hkt.c -lm -o g_hkt_w, without OpenMP, on the two macOS hosts); BEST_DFILE=out/d<s>.bin G_SA=<sa> G_SD=<sd> BEST_CCK=0 BEST_PIECES=64 BEST_PIECE=<p> ./g_hkt_w 73 <threads> out/s<s>p<p>.tmp for (sa, sd) = (17, 1) and (11, 13) and each of the 64 pieces (128 units; K11 57 on 16 threads, bos-game 26 on 16, laptop 26 on 3, windcharger 12 and jovana-mac 5 on one thread each, versalife 3 on 4; 2026-11-29 01:23 to 2026-12-06 00:13 EST, 20,891,765 thread-seconds of wall time; every unit wrote 0 rows with 0 nullity-capped systems; every log of a set has the same D list, 17,338,778 and 13,973,907 orbit minima; 30,046,888,928,537 pairs past the index and 65,209,009,183,928 patterns in all; sAp63 ran on two hosts with identical counters)",
+  "rows": []
+}
