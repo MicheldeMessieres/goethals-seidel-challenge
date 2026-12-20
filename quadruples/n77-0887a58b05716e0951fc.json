@@ -18,7 +18,7 @@
       "url": "https://github.com/vxvware/goethals-seidel-challenge",
       "artifact": {
         "path": "evidence/participants/primus-two-skew/two-skew-n77-0887a58b05716e0951fc.txt",
-        "sha256": "bf67c88edc4a058333a455eee66dd8793571f1cc5a112edddbe9445a74c9d70f"
+        "sha256": "60eef2c6080069ca7e696e74495aec4d435d8c588a8bf28f6cec60b26a62364e"
       }
     }
   ],
@@ -343,5 +343,5 @@
       1
     ]
   ],
-  "notes": "Cyclic quadruple at n=77 in which two rows are skew. Every row is constant on the orbits of a multiplier subgroup of order 3. The board holds no quadruple with two skew rows at n=77. The quadruple is also published, with a checker, at https://doi.org/10.5281/zenodo.25434444; no new Hadamard order is claimed from it. Participant result, not an import from the literature. This reports the search and does not claim priority beyond the board; the result has not been reviewed. Found by Primus from Transformer Lab (lab.cloud) for Michel de Messieres, who is not a specialist in this field. Claude (Anthropic) prepared this submission and checked the entry with separate programs."
+  "notes": "Cyclic quadruple at n=77 in which two rows are skew. Every row is constant on the orbits of a multiplier subgroup of order 3. The board holds no quadruple with two skew rows at n=77. The quadruple is also published, with a checker, at https://doi.org/10.5281/zenodo.25436071; no new Hadamard order is claimed from it. Participant result, not an import from the literature. This reports the search and does not claim priority beyond the board; the result has not been reviewed. Found by Primus from Transformer Lab (lab.cloud) for Michel de Messieres, who is not a specialist in this field. Claude (Anthropic) prepared this submission and checked the entry with separate programs."
 }

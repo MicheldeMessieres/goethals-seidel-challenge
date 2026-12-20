@@ -18,7 +18,7 @@
       "url": "https://github.com/vxvware/goethals-seidel-challenge",
       "artifact": {
         "path": "evidence/participants/primus-two-skew/two-skew-n133-73b3c314bc395600f1f8.txt",
-        "sha256": "df68f48f2efe7a30fb52c0b2b512f2dbeea420f8b8b73fe29b8c7b2a98881730"
+        "sha256": "6f2829cc4d3ec10021bd44adc1683f3c5a5a44f4e760776ef4e850ce81d1dd7e"
       }
     }
   ],
@@ -567,5 +567,5 @@
       -1
     ]
   ],
-  "notes": "Cyclic quadruple at n=133 in which two rows are skew. Every row is constant on the orbits of a multiplier subgroup of order 9. The board holds no quadruple with two skew rows at n=133. The quadruple is also published, with a checker, at https://doi.org/10.5281/zenodo.25434444; no new Hadamard order is claimed from it. Participant result, not an import from the literature. This reports the search and does not claim priority beyond the board; the result has not been reviewed. Found by Primus from Transformer Lab (lab.cloud) for Michel de Messieres, who is not a specialist in this field. Claude (Anthropic) prepared this submission and checked the entry with separate programs."
+  "notes": "Cyclic quadruple at n=133 in which two rows are skew. Every row is constant on the orbits of a multiplier subgroup of order 9. The board holds no quadruple with two skew rows at n=133. The quadruple is also published, with a checker, at https://doi.org/10.5281/zenodo.25436071; no new Hadamard order is claimed from it. Participant result, not an import from the literature. This reports the search and does not claim priority beyond the board; the result has not been reviewed. Found by Primus from Transformer Lab (lab.cloud) for Michel de Messieres, who is not a specialist in this field. Claude (Anthropic) prepared this submission and checked the entry with separate programs."
 }
